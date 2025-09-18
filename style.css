@@ -1,0 +1,41 @@
+body, html {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    font-family: Arial, sans-serif;
+}
+#map {
+    width: calc(100% - 250px);
+    height: 100%;
+    float: right;
+}
+#sidebar {
+    width: 250px;
+    height: 100%;
+    float: left;
+    background: #f8f9fa;
+    padding: 10px;
+    box-shadow: 2px 0 6px rgba(0,0,0,0.2);
+    overflow-y: auto;
+}
+button {
+    margin: 5px 0;
+    padding: 8px;
+    width: 100%;
+    cursor: pointer;
+}
+input {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 5px;
+}
+ul {
+    list-style: none;
+    padding: 0;
+}
+li {
+    margin: 5px 0;
+    padding: 5px;
+    background: #e9ecef;
+    border-radius: 4px;
+}
